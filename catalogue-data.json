@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T20:52:16+10:00",
-  "count": 2032,
+  "lastUpdated": "2026-12-05T13:12:16+10:00",
+  "count": 2036,
   "products": [
     {
       "code": "32S510M",
@@ -71,6 +71,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13L/63DEKAR3AU.jpg",
       "description": "The ThinkVision S24i-30 Monitor is easily the most practical choice to carry out daily office-related tasks. Its 23.8\" In-Plane Switching screen displays rich delightful colours and clarity with Full-HD 1920 x 1080 resolution. A 99% sRGB colour gamut offers you consistent colours and sharper images no matter the viewing angles. In a brand new, stylish and sophisticated Storm Grey colour. Its borderless design affords a distraction-free viewing experience both in a single and multi-system setup. Built-in Natural Low Blue Light technology filters out harmful blue light without affecting the picture quality to support extended screen time while reducing eye strain. A good selection of ports inc"
+    },
+    {
+      "code": "900-5G144-2500-000",
+      "sku": "",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition 96GB",
+      "brand": "NVIDIA",
+      "category": "",
+      "subCategory": "New Products",
+      "rrp": 25090,
+      "rrpInc": 27599,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/11W/900-5G144-2500-000.jpg",
+      "description": "The NVIDIA RTX PRO™ 6000 Blackwell Workstation Edition is the most powerful desktop GPU ever created, redefining performance and capability for professionals. Dominate the most advanced models and tackle the most demanding creative workflows with unmatched AI processing power. Built on the groundbreaking NVIDIA Blackwell architecture and equipped with 96GB of ultra-fast GDDR7 memory, the RTX PRO 6000 delivers unparalleled speed, precision, and efficiency, empowering you to achieve the impossible."
     },
     {
       "code": "A7Q10+P",
@@ -1370,7 +1384,7 @@
       "rrp": 36.32,
       "rrpInc": 39.95,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2026-12-09",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/09M/TESDXC64GIV3069.jpg",
       "description": "TEAMGROUP ELITE SDXC UHS-I U3 High Speed Memory Card has a read/write speed of up to 100/50MB. At the same time, it supports Video\r\nSpeed Class 30 (V30) and the current mainstream 4K Ultra HD video recording, so you can fully enjoy the fun of photography. Functions of\r\nwaterproof, anti-shock, anti-X-ray, anti-static, and etc. offer your data an all around protection."
     },
@@ -1625,20 +1639,6 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Uploads/image_1774500526910.jpg",
       "description": ""
-    },
-    {
-      "code": "83P91AA",
-      "sku": "",
-      "name": "HP 16GB RAM DDR5-5600 SODIMM Memory",
-      "brand": "HP",
-      "category": "Components",
-      "subCategory": "Memory",
-      "rrp": 456.91,
-      "rrpInc": 502.6,
-      "stock": 4,
-      "eta": "",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/05/83P91AA.jpg",
-      "description": "Upgrade your capacity for uninterrupted, undeterred, unbelievably fast speed. Upgrading to 16 GB DDR5 5600MHz SODIMM to open up your workspace to its full potential. Make way for all the things you need to get done, at once, with state-of-the-art processing power."
     },
     {
       "code": "4E407UT",
@@ -3601,20 +3601,6 @@
       "description": "Protect your HP EliteBook 8 G1i 13″ Flip with the most rugged laptop case on the market. Our always-on, premium laptop protection is perfect for your back-to-school, distance learning, or workplace needs. Gumdrop’s DropTech case features an easy to install, two (2)-piece, full-coverage design that boasts rubberized tread and reinforced air-cell corners along all eight (8) sides of the device to protect against bumps, drops, and more. What is the best laptop for students? Which laptops are best for work? Ones protected to handle all the “oops” moments that happen in the classroom, workplace, and beyond.\r\nWith TechShell Rugged certification, you can be confident that your device can survive drops up to four (4) feet, a much-needed peace of mind for tech directors, teachers, students, and businesses alike making our case a perfect school or workplace laptop case.\r\nYour IT department will love you for choosing Gumdrop thanks to our superior drop protection, quick, easy slide-and-click installation and transparent panels for asset tagging. Protect your devices and precious IT resources with a case you never have to think about, making deployments easy and device damage a thing of the past. Our DropTech case for HP EliteBook 8 G1i 13″ Flip provides custom-molded, always-on protection you can trust that is ready for anything. Why? Because we’ll drop everything to protect your tech."
     },
     {
-      "code": "01L011",
-      "sku": "",
-      "name": "Gumdrop DropTech for Lenovo 500e/500w",
-      "brand": "Gumdrop",
-      "category": "Computers",
-      "subCategory": "Bags, Cases & Covers",
-      "rrp": 96.32,
-      "rrpInc": 105.95,
-      "stock": 0,
-      "eta": "2026-12-07",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/15B/01L011.jpg",
-      "description": "Protect your Lenovo 500e/500w Yoga Gen 5 & Gen 4 with the most rugged Chromebook case on the market. Our always-on, premium protection is perfect for your back-to-school, distance learning, or workplace needs. Gumdrop’s DropTech case features an easy to install, two (2)-piece, full-coverage design that boasts rubberized tread and reinforced air-cell corners along all eight (8) sides of the device to protect against bumps, drops, and more. What is the best Chromebook for students? Which laptops are best for work? Ones protected to handle all the “oops” moments that happen in the classroom, workplace, and beyond."
-    },
-    {
       "code": "01H021",
       "sku": "",
       "name": "Gumdrop DropTech rugged for HP X360",
@@ -5155,6 +5141,20 @@
       "description": "Ultralight and effortlessly portable, the HP EliteBook X G2i 14 inch Notebook AI PC is your mobile command center—engineered for professionals on the move. Stay productive and protected with enterprise-grade security and performance, purpose-built to power today’s AI-enhanced workflows and tomorrow’s innovations."
     },
     {
+      "code": "DH6E1PT",
+      "sku": "",
+      "name": "HP EliteBook X G2i 14\", WUXGA IR, U7-356H, 32GB, 512GB , W11P, LTE 5G, 3YR, BLUE",
+      "brand": "HP",
+      "category": "Computers",
+      "subCategory": "Notebooks",
+      "rrp": 5885.09,
+      "rrpInc": 6473.6,
+      "stock": 0,
+      "eta": "2026-12-11",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/DH6E1PT 1.jpg",
+      "description": "Ultralight and effortlessly portable, the HP EliteBook X G2i 14 inch Notebook AI PC is your mobile command center—engineered for professionals on the move. Stay productive and protected with enterprise-grade security and performance, purpose-built to power today’s AI-enhanced workflows and tomorrow’s innovations."
+    },
+    {
       "code": "D71LJPT",
       "sku": "",
       "name": "HP Elitebook X G2i 14\", WUXGA PVCY, X7-358H, 32GB, 1TB , W11P, LTE 5G, 3YR, BLUE",
@@ -5220,7 +5220,7 @@
       "rrp": 4019.27,
       "rrpInc": 4421.2,
       "stock": 0,
-      "eta": "2026-12-11",
+      "eta": "2026-12-07",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/19/BP0G1PT.jpg",
       "description": "Delivering exceptional AI-enhanced performance with the latest Intel® Core Ultra processor[2] with an up to 13 TOPS NPU[3], the HP EliteDesk 8 Mini G1i AI PC's compact design, versatile deployment options, and advanced security features make it the ideal choice for modern workspaces."
     },
@@ -5248,7 +5248,7 @@
       "rrp": 3290,
       "rrpInc": 3619,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2026-12-09",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/HP EliteDesk 8 SFF G1i_1.jpg",
       "description": "Exceed demanding expectations with the HP EliteDesk 8 SFF G1i AI PC is the perfect choice for small workspaces. Powered by the latest Intel® Core™ Ultra processor with a 13 TOPS NPU, this secure, scalable, and powerful AI PC tackles your multitasking needs."
     },
@@ -5304,7 +5304,7 @@
       "rrp": 4032,
       "rrpInc": 4435.2,
       "stock": 3,
-      "eta": "2026-12-04",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/19/C0UL6PT.jpg",
       "description": "Featuring AI-enhanced performance with the latest Intel Core Ultra processor[2] and an up to 13 TOPS NPU.[3] The HP EliteStudio 8 AiO G1i AI PC offers advanced security, up to 4 TB of M.2 storage[4], and a sensational design, making it ideal for modern workspaces."
     },
@@ -5738,7 +5738,7 @@
       "rrp": 2947,
       "rrpInc": 3241.7,
       "stock": 20,
-      "eta": "2026-06-26",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Uploads/HP ProBook 4 G2i 16_1.jpg",
       "description": "Unify diverse workflows for hybrid professionals who need AI-enhanced performance they can explore across an expansive screen. The HP ProBook 4 G2i 16-inch Notebook integrates seamless upgradeability, reliable battery life and enterprise-grade security in a sleek device with a spacious view."
     },
@@ -7712,7 +7712,7 @@
       "rrp": 2044.55,
       "rrpInc": 2249,
       "stock": 22,
-      "eta": "2026-12-04",
+      "eta": "2026-12-07",
       "image": "https://www.mmt.com.au/Files/Uploads/ThinkBook_14_G9_IRL_CT1_03.jpg",
       "description": "Lenovo ThinkBook 14 G9 is a business-oriented 14-inch laptop designed for professionals and small-to-medium business users, offering a blend of performance, connectivity, and security features typical of Lenovo’s ThinkBook series.\r\nUpgrade from 1 Year to 3 Year Warranty with 5WS0K27114"
     },
@@ -7950,7 +7950,7 @@
       "rrp": 1818.18,
       "rrpInc": 2000,
       "stock": 10,
-      "eta": "2026-12-04",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/ThinkCentre_M70s_Gen_5_CT1_01.png",
       "description": "Whether you run a small business or the IT department of a massive enterprise, you can have confidence in these desktop PCs' reliability, ease of use and productivity - not to mention their green appeal. Choose from multiple form factors, then let these tools of business do the res"
     },
@@ -8552,7 +8552,7 @@
       "rrp": 4508.18,
       "rrpInc": 4959,
       "stock": 0,
-      "eta": "2026-12-07",
+      "eta": "2026-12-09",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/21NS00FAAU.jpg",
       "description": "The Lenovo ThinkPad X1 Carbon G13 is an ultra-premium business laptop designed for discerning professionals who demand the ultimate in performance and portability. Powered by the latest Intel Core U7-258V processor, it delivers exceptional power and efficiency in a sleek and lightweight package."
     },
@@ -8916,7 +8916,7 @@
       "rrp": 99.09,
       "rrpInc": 109,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15TA/FZ-VLNG211U.jpg",
       "description": "mpatible with TOUGHBOOK G2 Top Expansion Area"
     },
@@ -8986,7 +8986,7 @@
       "rrp": 453.64,
       "rrpInc": 499,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15TA/CF-VCB331.png",
       "description": ""
     },
@@ -9112,7 +9112,7 @@
       "rrp": 590,
       "rrpInc": 649,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/FZ-VBD401AU.png",
       "description": "Panasonic FZ-VBD401AU Blu-ray Drive for Toughbook 40 Mk2 Only"
     },
@@ -9546,7 +9546,7 @@
       "rrp": 1362.73,
       "rrpInc": 1499,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15TA/CF-VEK331LAP.png",
       "description": "Compatible with TOUGHBOOK 33"
     },
@@ -9630,7 +9630,7 @@
       "rrp": 99.09,
       "rrpInc": 109,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/FZ-VNS401U.png",
       "description": "Compatible with TOUGHBOOK 40"
     },
@@ -9700,7 +9700,7 @@
       "rrp": 190,
       "rrpInc": 209,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15TA/CF-VZSU1AW.png",
       "description": "Compatible with TOUGHBOOK 33"
     },
@@ -9756,7 +9756,7 @@
       "rrp": 262.73,
       "rrpInc": 289,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-28",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15TA/FZ-VZSU1TU_crop.jpg",
       "description": "The Standard Battery (FZ-VZSU1TU) is a battery pack designed for compatibility with the TOUGHBOOK G2 Standard."
     },
@@ -10274,7 +10274,7 @@
       "rrp": 5999.09,
       "rrpInc": 6599,
       "stock": 0,
-      "eta": "2027-02-02",
+      "eta": "2026-12-24",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/FZ-55_1.png",
       "description": "The Panasonic Toughbook 55 breaks new ground offering unrivalled flexibility in even the most demanding and unpredictable environments with its innovative modular expansion packs. I/O, optical drives, authentication readers, and even discrete graphic expansion packs are user-upgradeable. Backwards compatibility with the previous generation of docks protects customers' investments while saving time and resources."
     },
@@ -10288,7 +10288,7 @@
       "rrp": 5453.64,
       "rrpInc": 5999,
       "stock": 0,
-      "eta": "2026-12-02",
+      "eta": "2026-12-24",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/FZ-55_1.png",
       "description": "The Panasonic Toughbook 55 breaks new ground offering unrivalled flexibility in even the most demanding and unpredictable environments with its innovative modular expansion packs. I/O, optical drives, authentication readers, and even discrete graphic expansion packs are user-upgradeable. Backwards compatibility with the previous generation of docks protects customers' investments while saving time and resources."
     },
@@ -13298,7 +13298,7 @@
       "rrp": 135.45,
       "rrpInc": 149,
       "stock": 0,
-      "eta": "2027-01-29",
+      "eta": "2027-01-25",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13L/24E1N1200A.jpg",
       "description": "Experience productivity in Full HD. This monitor is equipped with essentials for the workplace, such as LowBlue mode to protect the eyes, IPS LED wide view technology for high-quality imagery, and 1ms MPRT for sharp visuals."
     },
@@ -13438,7 +13438,7 @@
       "rrp": 335.45,
       "rrpInc": 369,
       "stock": 0,
-      "eta": "2027-01-29",
+      "eta": "2027-01-25",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13L/27E1N2600A.jpg",
       "description": "This monitor is equipped with essentials for the workplace, such as Softblue to protect the eyes, IPS LED wide view technology and 120Hz refresh rate for high-quality imagery, and 1ms MPRT for sharp visuals."
     },
@@ -13578,7 +13578,7 @@
       "rrp": 817.27,
       "rrpInc": 899,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-02",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13L/34B1U5600CH.jpg",
       "description": "This USB-C monitor is for video watching, data transfer and power delivery. The integrated 5MP webcam delivers sharp images, and noise cancelling mic let people hear you fine. Windows Hello Webcam for quick access and strong security."
     },
@@ -13959,6 +13959,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13LL/PN-M552.jpg",
       "description": "The NEC M Series Commercial Display with NEC Media Player and Raspberry Pi Compute Module 4 SoC provides pixel-perfect imagery for large-format commercial applications. Supporting both landscape and portrait orientations this display also features modular customization to meet the needs of your unique situation. A full metal mechanical chassis allows for a more robust design necessary for commercial applications while maintaining aesthetics that work with a wide range of environments. A DisplayPort and two HDMI interfaces ensure ample connectivity."
+    },
+    {
+      "code": "PN-M652",
+      "sku": "",
+      "name": "Sharp PN-M652 65\" Large Display UHD",
+      "brand": "Sharp",
+      "category": "Display",
+      "subCategory": "Monitors - Digital Signage",
+      "rrp": 3392.73,
+      "rrpInc": 3732,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13LL/PN-M652.jpg",
+      "description": "The M Series Commercial Display with NEC Media Player and Raspberry Pi Compute Module 4 SoC provides pixel-perfect imagery for large-format commercial applications. Supporting both landscape and portrait orientations this display also features modular customization to meet the needs of your unique situation. A full metal mechanical chassis allows for a more robust design necessary for commercial applications while maintaining aesthetics that work with a wide range of environments. A DisplayPort and two HDMI interfaces ensure ample connectivity."
     },
     {
       "code": "PN-M752",
@@ -15361,6 +15375,20 @@
       "description": "NVIDIA L4 Tensor Core GPU is Powered by the NVIDIA Ada Lovelace architecture Designed to deliver outstanding gaming and creating, professional graphics, AI, and compute performance. It has a Single slot card featuring 24 GB of DDR6 memory and a 72W maximum power limit. NVIDIA L4 Tensor Core GPU supports x16 PCIe 4.0 connectivity. As the most efficient NVIDIA accelerator for mainstream use, servers equipped with L4 power up to 120X higher AI video performance and 2.7X more generative AI performance over CPU solutions, as well as over 4X more graphics performance than the previous GPU generation."
     },
     {
+      "code": "900-53669-2500-000",
+      "sku": "",
+      "name": "NVIDIA NVLINK Bridge 3-Slot",
+      "brand": "NVIDIA",
+      "category": "Graphic Output",
+      "subCategory": "Graphics Cards - Workstation",
+      "rrp": 284.55,
+      "rrpInc": 313,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/11W/900-53669-2500-000.jpg",
+      "description": "NVIDIA NVLINK Bridge 3-Slot is the world's first high-speed GPU interconnect offering a significantly faster alternative for multi-GPU systems than traditional PCIe-based solutions. Connecting two NVIDIA graphics cards with NVLink enables scaling of memory and performance1 to meet the demands of your largest visual computing workloads."
+    },
+    {
       "code": "900-52061-0000-000",
       "sku": "",
       "name": "NVIDIA Quadro Sync II Card",
@@ -15445,6 +15473,20 @@
       "description": "Breakthrough Performance Designed for Compact Workstations\r\nThe NVIDIA RTX PRO™ 4000 Blackwell SFF Edition sets a new standard for low-profile GPUs, combining NVIDIA Blackwell’s advanced architecture with 24 GB of GDDR7 memory to deliver the industry’s highest performance in a compact design. Designed for professionals who demand maximum AI, graphics, and compute performance available in compact systems.\r\nThe NVIDIA RTX PRO4000 Blackwell SFF Edition redefines what's possible in a compact, low-profile GPU, combining NVIDIA's revolutionary Blackwell architecture with 24 GB of ultra-fast GDDR7 memory to provide full size performance in a small form factor. Built to accelerate demanding professional workflows, it offers incredible AI compute, next-generation neural graphics, and unmatched power efficiency for its class. Equipped with fifth-generation Tensor Cores and fourth-generation RT Cores, the RTX PRO 4000 SFF effortlessly tackles large, complex datasets and multi-app workflows."
     },
     {
+      "code": "900-5G147-2550-000",
+      "sku": "",
+      "name": "NVIDIA RTX PRO 4500 Blackwell 32GB",
+      "brand": "NVIDIA",
+      "category": "Graphic Output",
+      "subCategory": "Graphics Cards - Workstation",
+      "rrp": 8635.45,
+      "rrpInc": 9499,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/11W/900-5G147-2550-000.jpg",
+      "description": "The NVIDIA RTX Pro 4500 is Powered by the NVIDIA Blackwell architecture, a paradigm shift in accelerated computing that merges unprecedented AI, ray tracing, and neural rendering advancements to redefine professional workflows for the next decade. It has a Dual slot card featuring 32 GB of GDDR7 memory and a 200W maximum power limit. NVIDIA RTX Pro 4500 supports x1 PCIe CEM5 connectivity. The new SM features increased processing throughput, and new neural shaders that integrate neural networks inside of programmable shaders to drive the next decade of AI-augmented graphics innovations."
+    },
+    {
       "code": "900-2G147-0000-000",
       "sku": "",
       "name": "NVIDIA RTX PRO 4500 Blackwell Server Edition (OEM Packaging)- Passive PCIe 32GB",
@@ -15499,6 +15541,20 @@
       "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/11W/900-5G153-2500-000.jpg",
       "description": "The NVIDIA RTX Pro 6000 Max-Q Workstation Edition is Powered by the NVIDIA Blackwell architecture, a paradigm shift in accelerated computing that merges unprecedented AI, ray tracing, and neural rendering advancements to redefine professional workflows for the next decade. It has a Dual slot card featuring  96GB of GDDR7 memory and a 300W maximum power limit. NVIDIA RTX Pro 6000 Max-Q supports x1 PCIe CEM5 connectivity. The new SM features increased processing throughput, and new neural shaders that integrate neural networks inside of programmable shaders to drive the next decade of AI-augmented graphics innovations."
+    },
+    {
+      "code": "900-52061-0000-100",
+      "sku": "",
+      "name": "NVIDIA RTX PRO Sync",
+      "brand": "NVIDIA",
+      "category": "Graphic Output",
+      "subCategory": "Graphics Cards - Accessories",
+      "rrp": 1362.73,
+      "rrpInc": 1499,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/11A/nvidia.png",
+      "description": "NVIDIA RTX PRO™ Sync solutions enable the creation of dazzling ultra-high-resolution, perfectly synchronized displays to meet the visualization and presentation needs across industries.\r\nDesigned for flexibility and scalability, RTX PRO Sync boards connect to select NVIDIA RTX PRO GPUs, synchronizing them with attached displays or projectors. RTX PRO Sync also enables NVIDIA Mosaic technology on those synchronized displays and projectors, providing an easy way to scale the resolution of any application.\r\nBenefits of RTX PRO Sync\r\nRTX PRO Sync with NVIDIA RTX PRO GPUs supports Windows 10, Windows 11, and Linux, providing a robust system that lets you:\r\n> Keep multi-projector systems or video walls free of imaging artifacts without impacting performance\r\n> Align inputs for multi-input display devices like 4K projectors or panels\r\n> Keep stereoscopic 3D displaying properly across multiple systems\r\n> Align displays or projectors to an external timing source\r\nCompatible GPUs\r\nNVIDIA RTX PRO 6000 Blackwell Workstation Edition\r\nNVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition\r\nNVIDIA RTX PRO 5000 Blackwell\r\nNVIDIA RTX PRO 4500 Blackwell\r\nNVIDIA RTX PRO 4000 Blackwell\r\nNVIDIA RTX™ 6000 Ada Generation\r\nNVIDIA RTX 5000 Ada Generation\r\nNVIDIA RTX 4500 Ada Generation\r\nNVIDIA RTX 4000 Ada Generation\r\nNVIDIA RTX 4000 SFF Ada Generation\r\nNVIDIA RTX A6000\r\nNVIDIA RTX A5500\r\nNVIDIA RTX A5000\r\nNVIDIA RTX A4500\r\nNVIDIA RTX A4000\r\nNVIDIA A40\r\nNVIDIA L40 | L40S\r\nQuadro® RTX 8000\r\nQuadro RTX 6000\r\nQuadro RTX 5000\r\nQuadro RTX 4000\r\nQuadro GV100"
     },
     {
       "code": "AF-AA-B",
@@ -17526,7 +17582,7 @@
       "rrp": 351,
       "rrpInc": 386.1,
       "stock": 5,
-      "eta": "",
+      "eta": "2027-01-07",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13M/AF-AT-D-B.jpg",
       "description": "Atdec Dual swing arms on post\r\nAF-AT-D-B is a dual swing arm monitor mount on a post, with black finish. \r\nThe swing arms and mounting heads move smoothly with fingertip adjustments. This ensures users easily achieve optimal viewing angle and ergonomic desk setup. \r\nChoose me for: \r\nDual monitors up to 32\" each\r\nComplete dual mount with desk clamp\r\nFeatures & specifications: \r\nMonitors each to 32\" \r\nFlat to 8kg (17.6lb) \r\nCurved to 5.5kg (12lb)\r\nVibration resistant \r\nHead movement:\r\nTilt +/-70°\r\nPan +/-90°\r\nPortrait-landscape rotation\r\nErgonomic function\r\nRecyclable materials\r\n10 year warranty \r\nBlack finish"
     },
@@ -17543,6 +17599,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Uploads/atdec-afs-at-dc-b-b-p01__21486.1729822363.1280.1280__56898.jpg",
       "description": "Atdec Dual swing arms on post\r\nAFS-AT-DC has dual swing arms attached to a post, typically used to hold monitors side-by-side. The mount has a black finish. \r\nThe swing arms extend and retract smoothly with fingertip adjustments. Each monitor has independently height, tilt, and pan. The heads allow rotation landscape-portrait for complete flexibility. Users easily achieve optimal viewing angle and ergonomics.\r\nChoose me for: \r\nSet and forget functionality\r\nFeatures & specifications: \r\nMonitors each to 27\"\r\nFlat to 8kg (17.6lb) \r\nCurved to 5.5kg (12lb)\r\nHead movement:\r\nTilt +/-70°\r\nPan +/-90°\r\nPortrait-landscape rotation\r\n360° rotation around pole, can be limited to 180°\r\nDesk clamp and bolt through fixings included\r\nGenerous cable management\r\nVibration resistant \r\nRecyclable materials\r\n10 year warranty \r\nBlack finish"
+    },
+    {
+      "code": "AF-AT-D-P",
+      "sku": "",
+      "name": "Atdec Dual Swing Arms on Post - Silver",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "Monitors - Mounts",
+      "rrp": 351,
+      "rrpInc": 386.1,
+      "stock": 0,
+      "eta": "2026-12-08",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13M/AF-AT-D-P_2.jpg",
+      "description": "Atdec Dual swing arms on post\r\nAF-AT-D-P is a dual swing arm monitor mount on a post, with silver finish. \r\nThe swing arms and mounting heads move smoothly with fingertip adjustments. This ensures users easily achieve optimal viewing angle and ergonomic desk setup. \r\nChoose me for: \r\nDual monitors up to 32\" each\r\nComplete dual mount with desk clamp\r\nFeatures & specifications: \r\nMonitors each to 32\" \r\nFlat to 8kg (17.6lb) \r\nCurved to 5.5kg (12lb)\r\nVibration resistant \r\nHead movement:\r\nTilt +/-70°\r\nPan +/-90°\r\nPortrait-landscape rotation\r\nErgonomic function\r\nRecyclable materials\r\n10 year warranty \r\nSilver finish"
     },
     {
       "code": "AFS-AT-DC+B",
@@ -17741,6 +17811,20 @@
       "description": "The TH-2050-VFM is a cutting-edge full motion mount with incredible versatility.  User friendly features are at the heart of the design, with Telehook’s Smooth GlideTM thrust bearing technology to effortlessly move any display up to 35kg  (77lbs).  The strong articulated arms allow the screen to be pulled out from the wall and turned for any viewing position. The VESA mounting hole plate ensures this die cast aluminium mount is compatible with a vast range of displays. It comes pre-assembled, with a design that guarantees quick and easy installation. The quick attachment/quick release mechanism allows you to install and detach your display in seconds."
     },
     {
+      "code": "TH-3060-UFL",
+      "sku": "",
+      "name": "Atdec Full Motion Wall Mount to 35kg",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "Wall Mounts",
+      "rrp": 402,
+      "rrpInc": 442.2,
+      "stock": 0,
+      "eta": "2026-12-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/TH-3060-UFL.jpg",
+      "description": "TH-3060-UFL is a full motion wall mount with capacity 35kg (77lb). It has a long arm and extreme adjustability.\r\nThe mount comes pre-assembled for fast easy installation. The display arm has alternative fixing points to accommodate the best viewing angle for the environment."
+    },
+    {
       "code": "AD-WM-5060",
       "sku": "",
       "name": "Atdec Full Motion Wall Mount to 50kg",
@@ -17795,6 +17879,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/AD-WM-7060.jpg",
       "description": "Atdec Full motion wall mount to 70kg (156lb)\r\nAD-WM-7060 full motion wall mount has capacity 70kg (154lb). The mounted display can be moved in/out, laterally, up/down, and rotationally.\r\nThe mount has fixed angle parallel to the wall and multiple features for fast and easy installation. Lateral shift enables the display to be positioned exactly as desired, even if offset to the wall bracket position. It has a built-in spirit level, forgiving slotted mounting holes, quick-connect display attachment, and easy to conceal magnetic tipped display release cords.\r\nChoose me for:\r\nMount site isn't an optimal viewing angle\r\nEasy access to the rear of the display \r\nPre-assembled for easy installation \r\nTechnical:\r\nHolds displays:\r\nto 70kg (154lb)\r\n32\" to 80\"\r\nDisplay adjustments:\r\nTilt -15° to +2°\r\nPan -90° to +90°\r\nRotational levelling -3° to +3°\r\nLateral shift +/-150mm (5.9\") \r\nArm extension 70mm to 800mm (2.8\" to 31.5\") \r\nVESA universal to 600x400\r\nCable management \r\nAluminium and steel material \r\n10 year warranty\r\n* wall mount hardware not included\r\nLearn more about Atdec digital signage mounts"
+    },
+    {
+      "code": "AD-WM-9080",
+      "sku": "",
+      "name": "Atdec Full Motion Wall Mount to 90kg",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "Wall Mounts",
+      "rrp": 624,
+      "rrpInc": 686.4,
+      "stock": 0,
+      "eta": "2026-12-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/AD-WM-9080.jpg",
+      "description": "Atdec Full motion wall mount to 90kg (200lb)\r\nAD-WM-9080 full motion wall mount has capacity 90kg (200lb). The mounted display can be moved in/out, laterally, up/down, and rotationally.\r\nThe mount has fixed angle parallel to the wall and multiple features for fast and easy installation. Lateral shift enables the display to be positioned exactly as desired, even if offset to the wall bracket position. It has a built-in spirit level, forgiving slotted mounting holes, quick-connect display attachment, and easy to conceal magnetic tipped display release cords.\r\nChoose me for:\r\nMount site isn't an optimal viewing angle\r\nEasy access to the rear of the display \r\nPre-assembled for easy installation \r\nTechnical:\r\nHolds displays:\r\nto 90kg (200lb)\r\n50\" to 100\"\r\nDisplay adjustments:\r\nTilt -10° to +5°\r\nPan -90° to +90°\r\nRotational levelling -5° to +5°\r\nLateral shift +/-200mm (7.9\") \r\nArm extension 110mm to 980mm (4\" to 39\") \r\nVESA universal to 800x600\r\nCable management \r\nAluminium and steel material \r\n10 year warranty\r\n* wall mount hardware not included\r\nLearn more about Atdec digital signage mounts"
     },
     {
       "code": "AC-GC-B",
@@ -18609,6 +18707,20 @@
       "description": "75x75, 100x100 VESA plate, spare part.  Compatible with products: SD-DO, SD-POS-VBM + B2B, SD-POS-HA + B2B, SD-WD, TH-1040-CTS/CTSW/CTL/CTLW, TH-1032-VFM, TH-1040-VFM, VFS DONUT MOUNTS"
     },
     {
+      "code": "SD-POS-HA-B2B",
+      "sku": "",
+      "name": "Atdec POS Second Display Head Accessory for SD-POS-HA",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "POS Mounts",
+      "rrp": 135,
+      "rrpInc": 148.5,
+      "stock": 0,
+      "eta": "2026-12-09",
+      "image": "https://www.mmt.com.au/Files/Uploads/atdec-sd-pos-ha-b2b-b3q__24051.jpg",
+      "description": "SD-POS-HA-B2B is an accessory for SD-POS-HA that allows addition of a second device, back to back. You must have an SD-POS-HA to use this second head. \r\nChoose me for: \r\nCreating a back-to-back POS mount\r\nTechnical specifications: \r\nDevice capacity 20kg (44lb)\r\nSwivel tilt/pan 20°\r\nLandscape-portrait rotation\r\nVESA 75x75 and 100x100\r\nOptional device security screw\r\n10 year warranty\r\nBlack finish\r\nAdd to SD-POS-HA to create a back-to-back POS mount."
+    },
+    {
       "code": "SD-POS-VBM-B2B",
       "sku": "",
       "name": "Atdec POS Second Display Head Accessory for SD-POS-VBM",
@@ -18632,7 +18744,7 @@
       "rrp": 382,
       "rrpInc": 420.2,
       "stock": 10,
-      "eta": "2026-12-04",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/24M/SD-DP-1150.jpg",
       "description": "The Atdec Donut Poles offer superior display versatility. They come in three different lengths each including one QuickShift Donut to guarantee a customized display installation. The cutting-edge QuickShift lever allows the screen to be moved up and down the pole by hand, without the need for any tools. Viewing angle and screen orientation are also fully adjustable thanks to the ball joint mechanism, finished off with a quick release mechanism to rapidly remove and change screens. Built in internal cable management ensures a professional finish for maximum display impact."
     },
@@ -19486,7 +19598,7 @@
       "rrp": 228,
       "rrpInc": 250.8,
       "stock": 8,
-      "eta": "2026-12-04",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/TH-40100-UF.jpg",
       "description": "The TH-40100-UF is the ideal mounting solution for large displays and heavy touch screens weighing up to 150kg (330lbs) and up to 100\" in size. Its low profile design supports the display just 39mm (1.5\") from the wall while a range of pre and post installation adjustment features, including spacers for uneven surface mounting, help to simplify the installation process. Incorporating a lockable security bar and robust steel construction adds additional security in challenging public environments."
     },
@@ -19701,20 +19813,6 @@
       "description": "Atdec Triple monitor stack mount\r\nAWMS-3-TH467 triple stack holds a large ultrawide monitor with two smaller monitors above. This configuration is popular in workspaces that upgrade from dual 24\" or 27\" displays to an ultrawide - moving the smaller monitors to a secondary role. \r\nConfigurations like this are for users that process large volumes of visual data, such as traders and finance professionals. The lower monitor is generally primary, with secondary apps such as messaging on the upper monitors. \r\nChoose me for:\r\nTwo layer primary-secondary setup\r\nFeatures for fast installation\r\nUpgradable modular construction\r\nFeatures & specifications:\r\nLower monitor to 49\":\r\nFlat to 40lb (18kg)\r\nCurved to 26.5lb (12kg)\r\nUpper monitors to 32\": \r\nFlat to 26.5lb (12kg)\r\nCurved to 22lb (10kg)\r\nIndependent tilt, pan, rotation at each head\r\nConcealed cable management\r\nSmooth fingertip adjustments\r\nInstaller-friendly features for mass projects\r\nBuilt in rotation limiters \r\nUniform VESA plates on all heads\r\nHandsfree drop-on VESA function\r\nLight, durable, & recyclable materials\r\nUpgradable & reconfigurable\r\n10 year warranty\r\nSilver finish\r\nAWM-LTHT HD TILT HEAD INSTALLATION TIPS\r\nLearn more about Atdec modular mounts for workspaces."
     },
     {
-      "code": "AD-TVAC-CM-B",
-      "sku": "",
-      "name": "Atdec TVC AV Cart Camera Mount Black",
-      "brand": "Atdec",
-      "category": "Mounting Solutions",
-      "subCategory": "Monitors - Mounts",
-      "rrp": 53,
-      "rrpInc": 58.3,
-      "stock": 0,
-      "eta": "2026-12-04",
-      "image": "https://www.mmt.com.au/Files/Images/Product Images/AD-TVAC-CM-B.png",
-      "description": "Camera mount accessory for TV/AV Carts\r\nAtdec Camera mount accessory for TV/AV Carts. Black.\r\nFeatures:\r\nCompatible with most carts\r\n8 levels of height adjustment\r\nSlots for velcro straps to secure equipment to shelf\r\nSupports camera with standard 3/8” screw thread\r\nReversible design\r\nBlack finish"
-    },
-    {
       "code": "AD-TVC-80-B",
       "sku": "",
       "name": "Atdec TVC Heavy-Duty TV/AV Cart up 55” to 86\" & 80kg",
@@ -19811,6 +19909,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/TH-2250-VF.jpg",
       "description": "The TH-2250-VF is the ultimate streamlined wall mount for screens weighing up to 50kg (110lbs). This sleek design holds the display just over half an inch from the wall, creating a seamless display that melts effortlessly into the decor, as if it were part of the wall itself. The TH-2250-VF has the added bonus of four security screws for theft resistance. It’s easy to install and can support three different VESA mounting hole patterns, which gives you a much greater choice of display compatibility."
+    },
+    {
+      "code": "TH-1040-VFL",
+      "sku": "",
+      "name": "Atdec Ultra Slim Full Motion Wall Mount to 35kg",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "Wall Mounts",
+      "rrp": 191,
+      "rrpInc": 210.1,
+      "stock": 0,
+      "eta": "2026-12-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13WM/TH-1040-VFL.jpg",
+      "description": "An ultra-slim and cost-effective solution for wall mounting small TVs that weigh up to 27kg.  Providing a steam-lined finish that supports your screen just 46mm from the wall, the articulated arm has three pivot points that enable superior control over screen position to perfect image quality and enjoyment.  This Telehook arm comes pre-assembled, for quick and easy installation, assisted by a quick attachment mechanism and integrated cable management. It supports a variety of VESA mounting hole configurations and comes with a 10 year warranty."
     },
     {
       "code": "AC-AP-4040",
@@ -19990,7 +20102,7 @@
       "rrp": 999.09,
       "rrpInc": 1099,
       "stock": 5,
-      "eta": "2026-12-07",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13MM/MT02E.jpg",
       "description": "Elevate your displays! Precisely adjust the height and move your with ease to optimise viewing and hands-on interaction in any space. Use the remote or the built-in app to adjust display height down to the inch for enhanced accessibility and viewing angles in a variety of spaces. The anti-collision safety sensor detects when something is in the way and prevent from impacts. Your display goes where you go! You can easily roll your display from room to room and lock it securely in place. The MT02E can hold smart boards and displays up to 120 kg (264 lbs) to fit your organisation’s choice of display solutions."
     },
@@ -20746,7 +20858,7 @@
       "rrp": 272.68,
       "rrpInc": 299.95,
       "stock": 2,
-      "eta": "2026-12-09",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DGS-F1010P-E.jpg",
       "description": "DGS-F1010P-E is 10 port 1Gps with 8 PoE port switch that offers 8 10/100/1000 Mbps PoE ports, 2 10/100/1000Mbps uplink ports, auto detection and identification IEEE802.3af/at standard PD device, then carry power to it. Therefore, do not worry it will destroy the private standard PoE or NonPoE equipment. DGS-F1010P-E is the best choice for mini type commercial network because it economically uses PoE deployment wireless AP and IP camera. It can resolve the problem of maintenance tedious, wireless coverage, terminal device powered, surveillance project. Maximum save the cost."
     },
@@ -21012,7 +21124,7 @@
       "rrp": 318.14,
       "rrpInc": 349.95,
       "stock": 3,
-      "eta": "2026-12-09",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DGS-1100-24V2.jpg",
       "description": "The DGS-1100V2 Series supports surveillance VLAN for IP surveillance deployments. This gives video traffic a dedicated VLAN and higher priority through the switch, separating surveillance traffic from the rest of the network. This ensures security and guarantees the quality of the video traffic, sparing businesses the added cost of dedicated surveillance hardware. Bandwidth Control can reserve bandwidth on a per-port basis for important functions that require larger bandwidth or have higher priority."
     },
@@ -21071,20 +21183,6 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/DES-F1026P-E+Q.jpg",
       "description": ""
-    },
-    {
-      "code": "DGS-F1210-26PS-E",
-      "sku": "",
-      "name": "D-Link 26-Port Smart Managed Switch 230W",
-      "brand": "D-Link",
-      "category": "Networking",
-      "subCategory": "Network - Switches",
-      "rrp": 1045.41,
-      "rrpInc": 1149.95,
-      "stock": 0,
-      "eta": "2026-12-09",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DGS-F1210-26PS-E.jpg",
-      "description": "The DGS-F1210 Series switches provide Power over Ethernet (PoE) support, reducing deployment time for IP cameras, VoIP phones, and access points. Dedicated power adapters are no longer required, as the DGS-F1210 Series switches comply with IEEE 802.3af (PoE) and 802.3at (PoE+) standards and provide up to 30 watts per port."
     },
     {
       "code": "DGS-F1210-26MPS-E",
@@ -24923,20 +25021,6 @@
       "description": "An adapter that can power UniFi PoE++ devices, reduce dependency on PoE switch power, and provide a Multi-Gigabit LAN connection."
     },
     {
-      "code": "UCG-FIBER",
-      "sku": "",
-      "name": "Ubiquiti UCG-Fiber Cloud Gateway Fiber",
-      "brand": "Ubiquiti",
-      "category": "Networking",
-      "subCategory": "Network - Router",
-      "rrp": 508.18,
-      "rrpInc": 559,
-      "stock": 0,
-      "eta": "2099-09-09",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/16R/UCG-FIBER.jpg",
-      "description": "Desktop 10G Cloud Gateway with integrated 4-port 2.5 GbE switch, NVR storage slot, and full UniFi application support.\r\nUniFi routing and cybersecurity in a strikingly compact form factor. Site Manager ready with multi-WAN load balancing and full IPS security."
-    },
-    {
       "code": "UCG-MAX",
       "sku": "",
       "name": "Ubiquiti UCG-Max UniFi Cloud Gateway",
@@ -25021,20 +25105,6 @@
       "description": "The Switch Lite 8 PoE (USW Lite 8 PoE) is a fully managed switch with (8) GbE RJ45 ports, including (4) PoE+ ports, and a 52W total PoE supply for your UniFi access points and other PoE devices. The USW Lite 8 PoE also offers an extensive suite of Layer 2 switching protocols, and can be monitored or configured from anywhere with the powerful, intuitive UniFi Network web application and mobile app."
     },
     {
-      "code": "USW-PRO-MAX-16-POE",
-      "sku": "",
-      "name": "Ubiquiti USW-Pro-Max-16-PoE-AU UniFi 16",
-      "brand": "Ubiquiti",
-      "category": "Networking",
-      "subCategory": "Network - Switches",
-      "rrp": 817.27,
-      "rrpInc": 899,
-      "stock": 0,
-      "eta": "2099-09-09",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/USW-PRO-MAX-16-POE.jpg",
-      "description": "A 16-port, Layer 3 Etherlighting switch with 2.5 GbE, PoE++ output, and versatile mounting options."
-    },
-    {
       "code": "USW-PRO-MAX-48-POE",
       "sku": "",
       "name": "Ubiquiti USW-Pro-Max-48-POE Switch",
@@ -25086,7 +25156,7 @@
       "rrp": 4320.91,
       "rrpInc": 4753,
       "stock": 0,
-      "eta": "2026-12-14",
+      "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/ACS8008SAC-404-PORT.png",
       "description": "The Avocent® ACS8000 advanced console server series continues the long running success story with a ground-up platform of innovation, integrating important new connectivity features such as cellular, gigabit fiber, USB and sensors. IT professionals and network operations center (NOC) personnel can now harness these new capabilities to further enable them to perform secure, remote data center management and out-ofband management of IT assets from anywhere in the world. Featuring a dual-core ARM processor architecture with expanded memory capabilities, the updated Linux operating system and DSView™ management software, provides the Avocent ACS8000 optimal performance, security, reliability for a complete out-of-band management solution."
     },
@@ -25352,7 +25422,7 @@
       "rrp": 7584.55,
       "rrpInc": 8343,
       "stock": 0,
-      "eta": "2026-12-22",
+      "eta": "2026-12-14",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/31I/ACS8016DAC-404.jpg",
       "description": "The Vertiv Avocent ACS8000 Advanced Console Server system integrates connectivity features for secure in-band and out-of-band network remote management of IT assets from anywhere in the world. It includes a 16 port console server and dual AC power supply. The serial console system helps maximize IT asset productivity while providing scalability and reducing operational costs for a range of applications from insurance and financial institutions, to education, government, healthcare, oil and gas, the military, retail/wholesale and more."
     },
@@ -25394,7 +25464,7 @@
       "rrp": 18358.18,
       "rrpInc": 20194,
       "stock": 0,
-      "eta": "2027-01-21",
+      "eta": "2027-02-08",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/ADX-MP1000DAC-400.png",
       "description": "The Vertiv™ Avocent® MP1000 Management Platform enables IT teams to manage IT infrastructure remotely and securely, while benefitting from automated deployment and configuration processes.\r\nThe Vertiv Avocent ADX Management Platform helps your teams perform remote testing at scale by securely managing and controlling devices, providing automated processes and enabling session sharing.\r\nThe Vertiv Avocent ADX Management Platform helps you securely manage all your infrastructure, from the enterprise to the edge."
     },
@@ -25422,7 +25492,7 @@
       "rrp": 1353.64,
       "rrpInc": 1489,
       "stock": 0,
-      "eta": "2099-09-09",
+      "eta": "2027-02-07",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/EDGE-1500IRM1U.png",
       "description": "Vertiv Edge is a family of highly reliable, efficient, manageable and flexible line interactive sinewave UPSs, with models ranging from 500VA to 3000VA in tower, rack/tower and rack-mount form factors. With a 0.9 power factor, controllable outlets and extended runtime options, Vertiv Edge is the right choice for protecting server and networking equipment in distributed and Edge IT applications. Available in 1U and 2U options as well as a short-depth 3U 3000VA model, it can provide optimum runtime at the right size and power density in a cost effective UPS solution."
     },
@@ -26066,7 +26136,7 @@
       "rrp": 6998.18,
       "rrpInc": 7698,
       "stock": 0,
-      "eta": "2026-06-29",
+      "eta": "2027-02-26",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/31D/GXT5LI-3000IRT2UXL.jpg",
       "description": "The Vertiv Liebert GXT5 Lithium-Ion double-conversion online UPS provides the highest level of power conditioning and power protection for critical business IT systems such as network equipment and business servers. This ensures that your mission-critical systems and applications are protected in the event of any utility power problems such as power surges or a complete loss of power. The Liebert GXT5 UPS protects against the widest range of power problems and seamlessly switches to battery backup if the quality of the input power is outside of acceptable operating levels."
     },
@@ -26206,7 +26276,7 @@
       "rrp": 293.64,
       "rrpInc": 323,
       "stock": 0,
-      "eta": "2026-12-14",
+      "eta": "2027-01-08",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/31I/MPUIQ-VMCDP.jpg",
       "description": "The MPUIQ KVM module provides a DisplayPort KVM connection for the MergePoint Unity, AV 2000 and AV 3000 KVM switch families."
     },
@@ -26293,20 +26363,6 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/18/FI-7460.jpg",
       "description": "The most compact scanner reliably handles mixed batches and large sizes"
-    },
-    {
-      "code": "FI-8170",
-      "sku": "",
-      "name": "Fujitsu RICOH FI-8170 Scanner",
-      "brand": "Fujitsu",
-      "category": "Printers",
-      "subCategory": "Scanners",
-      "rrp": 1771.82,
-      "rrpInc": 1949,
-      "stock": 0,
-      "eta": "2099-09-09",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/18/FI-8170.jpg",
-      "description": "The fi-8170 supports multiple operation modes according to users’ environments, may that require sharing among teams with PC-less colleagues, or LAN connectivity and USB 3.2."
     },
     {
       "code": "44315310",
