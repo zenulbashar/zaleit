@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T21:15:17+10:00",
-  "count": 2010,
+  "lastUpdated": "2026-12-12T21:34:47+10:00",
+  "count": 2019,
   "products": [
     {
       "code": "32S510M",
@@ -325,6 +325,20 @@
       "description": "The Hadron GMSL Carrier Board for Orin NX and Orin Nano stands out as an ultra-compact, robust, and feature-rich solution, boasting dual GMSL2 camera inputs. It ensures high-speed, dependable data communication, crucial for autonomous applications. Just slightly larger than the Jetson SODIMM module, Hadron is perfect for GMSL vision applications, inference processing, and unmanned payloads, making it an ideal choice for AI computing at the Edge. Hadron’s design accepts a wide input voltage range, provides a comprehensive I/O set, with locking I/O connectors optimized for rugged environments."
     },
     {
+      "code": "CBG732",
+      "sku": "",
+      "name": "Connect Tech Hadron NGX024 Power Cable Female DC Jack",
+      "brand": "Connect Tech",
+      "category": "AI Solutions",
+      "subCategory": "Artificial Intelligence",
+      "rrp": 70,
+      "rrpInc": 77,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au",
+      "description": ""
+    },
+    {
       "code": "CBG341",
       "sku": "",
       "name": "Connect Tech Quad FAKRA GMSL Cable 1 Meter",
@@ -348,7 +362,7 @@
       "rrp": 2271.82,
       "rrpInc": 2499,
       "stock": 3,
-      "eta": "",
+      "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/41/AGX202.jpg",
       "description": "Rogue Carrier for Jetson AGX Orin is a full-featured carrier board specifically designed for commercially deployable platforms.\r\nRogue for Jetson AGX Orin provides access to an impressive list of latest generation interfaces on the Jetson AGX Orin and AGX Orin Industrial* while adding additional interfaces of 2x 10GbE, 3x USB 3.1, HDMI and a locking Mini-Fit Jr. power input connector.\r\nIntegrations with external storage and WiFi/Bluetooth via Intel 8265 are also available.\r\n*Jetson AGX Orin Industrial module is supported on Rev D or later on the AGX202"
     },
@@ -393,6 +407,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/41/NGX027.jpg",
       "description": "The Super Hadron-DM Carrier Board for Jetson Orin Nano is an ultra small, rugged and feature rich carrier for AI Computing at the Edge. Just slightly larger than the Jetson SODIMM module, Super Hadron-DM is ideal for vision applications, inference, and unmanned payloads. Super Hadron-DM features Dual MIPI CSI-2 connectors for greater versatility. Supporting Super Mode for the Jetson Orin NX, and Jetson Orin Nano modules, users can transition between modules depending on their AI processing requirements."
+    },
+    {
+      "code": "XHG323",
+      "sku": "",
+      "name": "Connect Tech Thermal Plate",
+      "brand": "Connect Tech",
+      "category": "AI Solutions",
+      "subCategory": "Artificial Intelligence",
+      "rrp": 180.91,
+      "rrpInc": 199,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/41/noimage.jpg",
+      "description": "Connect Tech Thermal Plate for NVIDIA Jetson  Orin NX Module (16GB)"
     },
     {
       "code": "XHG332",
@@ -572,7 +600,7 @@
       "rrp": 908.18,
       "rrpInc": 999,
       "stock": 47,
-      "eta": "",
+      "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/Jetson-Orin-Nano-8GB-Module-TopDown (2).jpg",
       "description": "The NVIDIA Jetson Orin Nano 8GB is a compact production module for generative AI, computer vision, robotics and intelligent edge devices. It provides accelerated AI computing and access to the NVIDIA Jetson software ecosystem.\r\n8GB memory\r\nNVIDIA Ampere GPU architecture\r\nArm CPU architecture\r\nSupports high-speed cameras and peripherals\r\nCompact, power-efficient design\r\nBuilt for entry-level edge AI\r\nSuitable for smart cameras, robots and clanker applications\r\nOrigin: China, USA or Vietnam\r\nThe module enables local AI inference and sensor processing in affordable, space-constrained products\r\nClick here to contact our dedicated AI sales team about Jetson\r\nFor more product information, please click here"
     },
@@ -619,18 +647,18 @@
       "description": "NVIDIA Jetson Orin NX 16GB delivers compact edge AI processing for robotics, autonomous systems and intelligent vision equipment requiring confirmed USA origin.\r\nIts combination of processing capability, compact dimensions and energy efficiency supports demanding embedded inference applications.\r\nClick here to contact our dedicated AI sales team about Jetson\r\nFor more product information, please click here"
     },
     {
-      "code": "110110191",
+      "code": "900-13767-0010-0V1",
       "sku": "",
-      "name": "Seeed Studio reComputer Industrial J4012 (Fanless) with Orin NX 16GB",
-      "brand": "SEEED",
+      "name": "NVIDIA Jetson Orin NX 8GB (USA/VN Made)",
+      "brand": "NVIDIA",
       "category": "AI Solutions",
       "subCategory": "Artificial Intelligence",
-      "rrp": 2726.36,
-      "rrpInc": 2999,
+      "rrp": 1544.55,
+      "rrpInc": 1699,
       "stock": 0,
       "eta": "2099-09-09",
-      "image": "https://www.mmt.com.au/Files/Images/Product Images/row19-recomputer_industrial_.jpg",
-      "description": "reComputer Industrial J4012 features NVIDIA Jetson Orin NX 16GB module for 100 TOPS AI performance and supports hybrid connectivity including 2 RJ-45 Ethernet ports, 1 RS232/422/485 & CAN port, etc. Fanless with versatile mounting options allows deployment for more harsh environments and heavier loads."
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/jetson-orin-nx-16gb-module (2).png",
+      "description": "The NVIDIA Jetson Orin NX 8GB USA/Vietnam-made module delivers efficient edge AI processing for robotics, vision systems and autonomous machines in the smallest Jetson form factor.\r\n8GB LPDDR5 memory\r\nNVIDIA Ampere GPU architecture\r\nArm Cortex-A78AE CPU\r\nCompact, energy-efficient module\r\nSupports multiple AI pipelines\r\nHigh-speed camera and peripheral support\r\nSuitable for edge AI and clanker applications\r\nOrigin: USA or Vietnam\r\nThe module enables capable AI inference and sensor processing within space-constrained production systems\r\nClick here to contact our dedicated AI sales team about Jetson\r\nFor more product information, please click here"
     },
     {
       "code": "01H024",
@@ -1706,7 +1734,7 @@
       "rrp": 53.64,
       "rrpInc": 59,
       "stock": 15,
-      "eta": "2026-12-11",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/624c4bce-08d8-4d5d-8916-66312e329521.png",
       "description": "Work seamlessly with a versatile and customizable mouse that is responsibly made. Enhance your experience by connecting with up to two devices and moving content across operating systems. Be at your best with programmable buttons, ergonomic design, and battery life that lasts up to 24 months. Plus, enjoy the freedom to work on most surfaces with a Multi-Surface Sensor technology."
     },
@@ -3769,6 +3797,20 @@
       "description": "Gumdrop SLIMTECH FOR DELL 3110/3100 CHROMEBOOK (2-IN-1)\r\nThe perfect solution for in-class protection for your Dell Chromebook 3100 (2-in-1). SlimTech, the latest innovation from Gumdrop, provides solid bump and scratch protection within a slim form factor that’s optimized for charge carts."
     },
     {
+      "code": "06D010",
+      "sku": "",
+      "name": "Gumdrop SlimTech FOR DELL LATITUDE 3440",
+      "brand": "Gumdrop",
+      "category": "Computers",
+      "subCategory": "Bags, Cases & Covers",
+      "rrp": 72.68,
+      "rrpInc": 79.95,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/15B/06D010.jpg",
+      "description": "Gumdrop's SlimTech case for Dell Latitude 3440 (Clamshell) provides a light, sleek, and budget-friendly student or workplace laptop case option perfect for back-to-school, distance learning, or working in the office. Designed to be the best laptop case for schools and businesses, the case features two (2)-piece, full coverage construction, surrounding the screen of the device with rubberized bumpers to cushion bumps and provide drop protection for falls up to two (2) feet. With quick and easy installation and transparent top and bottom panels perfect for asset tagging and management, Gumdrop cases are an IT department's dream. A perfect school or business laptop case!"
+    },
+    {
       "code": "06D011",
       "sku": "",
       "name": "Gumdrop SlimTech FOR DELL LATITUDE 7340",
@@ -4265,8 +4307,8 @@
       "brand": "HP",
       "category": "Computers",
       "subCategory": "Notebooks",
-      "rrp": 2266.92,
-      "rrpInc": 2493.61,
+      "rrp": 2327.82,
+      "rrpInc": 2560.6,
       "stock": 18,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/BX7R7PT 1.jpg",
@@ -4800,7 +4842,7 @@
       "rrp": 4168.18,
       "rrpInc": 4585,
       "stock": 39,
-      "eta": "2026-12-11",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/BX3Q8PT 1.jpg",
       "description": "Experience unparalleled productivity and efficiency with the HP EliteBook 8 G1i 14-inch Next Gen AI PC. Designed for strategic work, offering seamless multitasking and unique collaboration features. Accomplish more, faster than ever, with AI that maintains momentum, offloads tasks, and analyzes data like never before."
     },
@@ -4993,8 +5035,8 @@
       "brand": "HP",
       "category": "Computers",
       "subCategory": "Notebooks",
-      "rrp": 4835.09,
-      "rrpInc": 5318.6,
+      "rrp": 3282.36,
+      "rrpInc": 3610.6,
       "stock": 1,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15/B9GD6PT.jpg",
@@ -5066,7 +5108,7 @@
       "rrp": 5885.09,
       "rrpInc": 6473.6,
       "stock": 0,
-      "eta": "2026-12-11",
+      "eta": "2026-12-15",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/DH6E1PT 1.jpg",
       "description": "Ultralight and effortlessly portable, the HP EliteBook X G2i 14 inch Notebook AI PC is your mobile command center—engineered for professionals on the move. Stay productive and protected with enterprise-grade security and performance, purpose-built to power today’s AI-enhanced workflows and tomorrow’s innovations."
     },
@@ -5920,7 +5962,7 @@
       "rrp": 571.45,
       "rrpInc": 628.6,
       "stock": 0,
-      "eta": "2026-12-18",
+      "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15AD/AW5M5UT.jpg",
       "description": "Work without interruptions and maximize productivity with ultimate power delivery from the HP Thunderbolt 4 Ultra 280W G6 Dock. Effortlessly manage, connect and power the devices you love with state-of-the-art security and connectivity."
     },
@@ -6225,8 +6267,8 @@
       "brand": "HP",
       "category": "Computers",
       "subCategory": "Notebooks Workstation",
-      "rrp": 3428,
-      "rrpInc": 3770.8,
+      "rrp": 3250.05,
+      "rrpInc": 3575.05,
       "stock": 7,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/15WS/BV8B6PT_1.jpg",
@@ -6379,8 +6421,8 @@
       "brand": "HP",
       "category": "Computers",
       "subCategory": "Notebooks Workstation",
-      "rrp": 3984,
-      "rrpInc": 4382.4,
+      "rrp": 3155.09,
+      "rrpInc": 3470.6,
       "stock": 26,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Uploads/HP ZBook 8 G1i 14_1.jpg",
@@ -6452,7 +6494,7 @@
       "rrp": 3148.18,
       "rrpInc": 3463,
       "stock": 0,
-      "eta": "2026-12-16",
+      "eta": "2026-12-18",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/DP3R4PT 1.jpg",
       "description": "The HP ZBook 8 G1i 14 Mobile Workstation is designed for professionals who need powerful, reliable performance to handle demanding workloads, multitask efficiently, and accelerate AI-assisted workflows. Its portable design and business-focused features make it an ideal choice for engineers, designers, architects, and business professionals who need workstation-level productivity both in the office and on the go."
     },
@@ -7493,20 +7535,6 @@
       "description": "The GoCabby VR charges 4 headsets and controllers (similar to Metaquest 2). They are securely held in a foam insert. Features a dual 5 x USB-A and USB-C charging hub, the USB-C ports provide power delivery of up to 30W. It Never Overcharges, the hub will recognize the devices and supply the maximum power they can receive, they will stop charging when they reach 100%. Provides Device Protection in a hard-wearing case with 4 securing clasps and two stainless steel padlock protector holes. Extendable Handles with Castors for easy maneuverability and soft touch handles for carrying and lifting the case. With Support for Life with Lifetime Warranty (5 years electrical), shipped fully assembled."
     },
     {
-      "code": "21R2X006R1-256GB-OB",
-      "sku": "",
-      "name": "-Box Opened- Lenovo ThinkPad T14s G6 U7-265U vPro, 16GB,  256GB SSD, 14\" WUXGA, W11P, 1Y MMT WTY",
-      "brand": "Lenovo",
-      "category": "Computers",
-      "subCategory": "Notebooks",
-      "rrp": 1726.36,
-      "rrpInc": 1899,
-      "stock": 0,
-      "eta": "2026-12-14",
-      "image": "https://www.mmt.com.au/Files/Images/Product Images/lenovo-t14s-u7-16gb-256gb_ac83da7a993a90d4b9203972f1775ee9.jpg",
-      "description": "The Lenovo ThinkPad T14s Gen 6 (Type 21R2X006R1) is an ultra-lightweight, durable business laptop designed for professionals who need effortless portability and all-day productivity on the go. Blending a sleek, refined design with enterprise-grade reliability and modern security, it delivers a seamless computing experience anywhere work takes you."
-    },
-    {
       "code": "21R2X006R1-1TB-OB",
       "sku": "",
       "name": "-Box Opened- Lenovo ThinkPad T14s G6 U7-265U vPro, 16GB, 1TB SSD, 14\" WUXGA TS, W11P, 1Y MMT WTY",
@@ -7515,6 +7543,20 @@
       "subCategory": "Notebooks",
       "rrp": 1908.18,
       "rrpInc": 2099,
+      "stock": 0,
+      "eta": "2026-12-14",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/lenovo-t14s-u7-16gb-256gb_ac83da7a993a90d4b9203972f1775ee9.jpg",
+      "description": "The Lenovo ThinkPad T14s Gen 6 (Type 21R2X006R1) is an ultra-lightweight, durable business laptop designed for professionals who need effortless portability and all-day productivity on the go. Blending a sleek, refined design with enterprise-grade reliability and modern security, it delivers a seamless computing experience anywhere work takes you."
+    },
+    {
+      "code": "21R2X006R1-256GB-OB",
+      "sku": "",
+      "name": "-Box Opened- Lenovo ThinkPad T14s G6 U7-265U vPro, 16GB, 256GB SSD, 14\" WUXGA TS, W11P, 1Y MMT WTY",
+      "brand": "Lenovo",
+      "category": "Computers",
+      "subCategory": "Notebooks",
+      "rrp": 1726.36,
+      "rrpInc": 1899,
       "stock": 0,
       "eta": "2026-12-14",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/lenovo-t14s-u7-16gb-256gb_ac83da7a993a90d4b9203972f1775ee9.jpg",
@@ -8286,7 +8328,7 @@
       "rrp": 3218.18,
       "rrpInc": 3540,
       "stock": 0,
-      "eta": "2026-10-06",
+      "eta": "2026-12-18",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/ThinkPad_T14s_Gen_6_Intel_CT1_01.jpg",
       "description": "The Lenovo ThinkPad T14s Gen 6 is a sleek and lightweight business laptop designed for professionals, combining dependable performance, intelligent AI-powered productivity, enhanced security, and a durable design for seamless work wherever you go."
     },
@@ -11296,7 +11338,7 @@
       "rrp": 122.91,
       "rrpInc": 135.2,
       "stock": 0,
-      "eta": "2026-12-23",
+      "eta": "2026-12-21",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13SF/BPNAP003.jpg",
       "description": "Enables incredibly vivid screen viewing with proprietary technology that enables 85% transmission of the device's brightness. On average, 25% more brightness than the other black privacy filters on the market. Nanolouver technology that powers a premium visual experience, perfectly balancing privacy, exceptional brightness and clarity."
     },
@@ -11917,6 +11959,20 @@
       "description": "Wall bracket\r\nAWM-W-B is a wall fixing to mount a single monitor arm. It was designed for mounting heavy and curved displays. Note that the arm capacity must be taken into consideration when evaluating total capacity. \r\nChoose me for:\r\nWall mounting heavy or curved monitors\r\nEnvironments where space is at a premium\r\nPrivate offices and retail POS\r\nTechnical specifications:\r\nCapacity to 40lb (18kg)\r\nAluminum material\r\nBlack finish\r\nLearn more about custom design Atdec Modular creations."
     },
     {
+      "code": "AWM-W-S",
+      "sku": "",
+      "name": "Atdec AWM Wall Mount Fixing - Silver",
+      "brand": "Atdec",
+      "category": "Display",
+      "subCategory": "Display Accessories",
+      "rrp": 80,
+      "rrpInc": 88,
+      "stock": 0,
+      "eta": "2026-12-16",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/13LA/AWM-W-S.jpg",
+      "description": "Wall bracket\r\nAWM-W is a wall fixing to mount a single monitor arm. It was designed for mounting heavy and curved displays. Note that the arm capacity must be taken into consideration when evaluating total capacity. \r\nChoose me for:\r\nWall mounting heavy or curved monitors\r\nEnvironments where space is at a premium\r\nPrivate offices and retail POS\r\nTechnical specifications:\r\nCapacity to 40lb (18kg)\r\nAluminum material\r\nSilver finish\r\nLearn more about custom design Atdec Modular creations."
+    },
+    {
       "code": "AW-FB-B",
       "sku": "",
       "name": "Atdec Bolt/Grommet Fixing for Ora - Black",
@@ -12015,6 +12071,20 @@
       "description": "Balance work and life efficiently and easily. With the GW3290QT, switching between devices and activities became even more effortless as one USB-C cable and integrated USB-hub connects all. Showcase your taste with impeccable details and quality, the GW3290QT presents a customizable design that accommodates every lifestyle."
     },
     {
+      "code": "VS25",
+      "sku": "",
+      "name": "BenQ InstaShow VS25 Conferencing System",
+      "brand": "BenQ",
+      "category": "Display",
+      "subCategory": "Display Accessories",
+      "rrp": 2908.18,
+      "rrpInc": 3199,
+      "stock": 0,
+      "eta": "2026-12-21",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/VS25.png",
+      "description": "InstaShow enables instant plug-and-play wireless conferencing—no apps, drivers, or network setup required. Presenters—even guests—can access video conferencing cameras and audio to enable instant collaboration with a tap."
+    },
+    {
       "code": "WDC25",
       "sku": "",
       "name": "BenQ InstaShow WDC25 4K UHD Wireless Presentation System",
@@ -12038,7 +12108,7 @@
       "rrp": 1362.73,
       "rrpInc": 1499,
       "stock": 7,
-      "eta": "2026-12-14",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/MA270S.png",
       "description": "Designed to match with your MacBook Pro and MacBook Air, the BenQ MA270S 27\" 5K HDR Nano Gloss Monitor delivers exceptional UHD 5K (5120 x 2880) details while its nano gloss anti-glare panel provides rich, accurate color for your photo and video editing workflow along with vibrant high-dynamic range visuals that are tuned to match your MacBook's display. Furthermore, the BenQ MA270S enhances your desk's simplicity with versatile Thunderbolt 4 connectivity plus included KVM switch."
     },
@@ -12052,7 +12122,7 @@
       "rrp": 680.91,
       "rrpInc": 749,
       "stock": 5,
-      "eta": "2026-12-14",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13L/MA270U.jpg",
       "description": "Expand Your MacBook’s View with Consistent Colours Through Just One Cable! Most external monitors display colours differently from MacBook. As the colour-matching monitor for your MacBook, the BenQ MA270U delivers the P3 wide colour gamut and BenQ's meticulously calibrated vibrant colours for MacBook. Now you can synchronise controls between your MacBook and monitor with simple keystrokes, like on a MacBook. Just press the brightness or volume key, and both displays will adjust simultaneously. Experience Mac-like simplified settings with BenQ Display Pilot 2 software!"
     },
@@ -12066,7 +12136,7 @@
       "rrp": 771.82,
       "rrpInc": 849,
       "stock": 1,
-      "eta": "2026-12-14",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/MA270UP.png",
       "description": "Designed to fully integrate with your MacBook Pro and MacBook Air, the gray BenQ MA270UP 27\" 4K HDR Monitor features elegant and minimalist look. Beyond its aesthetics, this UHD 4K 3840 x 2160 resolution monitor enhances your professional photo and video editing workflow with versatile connectivity, streamlined controls, and rich high-dynamic range visuals that are tuned to match your MacBook's display."
     },
@@ -13872,7 +13942,7 @@
       "rrp": 3392.73,
       "rrpInc": 3732,
       "stock": 0,
-      "eta": "2026-12-11",
+      "eta": "2026-12-14",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13LL/PN-M652.jpg",
       "description": "The M Series Commercial Display with NEC Media Player and Raspberry Pi Compute Module 4 SoC provides pixel-perfect imagery for large-format commercial applications. Supporting both landscape and portrait orientations this display also features modular customization to meet the needs of your unique situation. A full metal mechanical chassis allows for a more robust design necessary for commercial applications while maintaining aesthetics that work with a wide range of environments. A DisplayPort and two HDMI interfaces ensure ample connectivity."
     },
@@ -15132,7 +15202,7 @@
       "rrp": 5444.55,
       "rrpInc": 5989,
       "stock": 0,
-      "eta": "2026-12-22",
+      "eta": "2027-01-06",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/11E/XTO3-N3408CTX.jpg",
       "description": "Matrox® Extio N3408 are the world’s first IP KVM extenders to deliver 4Kp60 4:4:4 UHD performance or quad-display capabilities over standard Gigabit Ethernet at unprecedented low bitrates. Extio N3408 can be configured as a point-to-point or networked KVM extender, extending multiple video, keyboard, mouse, USB 2.0, and audio signals using a single fiber optic or copper cable. Ready compatibility with standard network switches significantly diminishes the total cost of ownership to deliver a scalable KVM matrix switching solution."
     },
@@ -15174,7 +15244,7 @@
       "rrp": 7162.73,
       "rrpInc": 7879,
       "stock": 0,
-      "eta": "2026-12-22",
+      "eta": "2027-01-06",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/11E/XTO3-N3408RX.jpg",
       "description": "Matrox® Extio N3408 are the world’s first IP KVM extenders to deliver 4Kp60 4:4:4 UHD performance or quad-display capabilities over standard Gigabit Ethernet at unprecedented low bitrates. Extio N3408 can be configured as a point-to-point or networked KVM extender, extending multiple video, keyboard, mouse, USB 2.0, and audio signals using a single fiber optic or copper cable. Ready compatibility with standard network switches significantly diminishes the total cost of ownership to deliver a scalable KVM matrix switching solution."
     },
@@ -15188,7 +15258,7 @@
       "rrp": 399.09,
       "rrpInc": 439,
       "stock": 0,
-      "eta": "2026-12-22",
+      "eta": "2027-01-06",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/11A/XTO3-SFPSM.jpg",
       "description": "Matrox Extio 3 Single-Mode Fiber Optic Transceiver for the Matrox Extio 3 - N3408 High Performance IP KVM Extenders"
     },
@@ -18217,6 +18287,20 @@
       "description": "The SD-WD mount is a low profile, robust design created to cope with demanding commercial environments and a heavy workload requiring quick installation and very flexible screen positioning. Despite its durability, the mount doesn't compromise on ease of adjustment. Supporting screens of up to 25kg (55lbs), the range of movements include 20 degree infinite adjustment in any direction, portrait to landscape rotation and a quick release mechanism for easy screen changing. Installation is fast and simple with a choice of VESA mounting hole patterns to increase monitor compatibility."
     },
     {
+      "code": "AD-30100-WF",
+      "sku": "",
+      "name": "Atdec Low Profile Wall Mount up to 30kg",
+      "brand": "Atdec",
+      "category": "Mounting Solutions",
+      "subCategory": "Wall Mounts",
+      "rrp": 34,
+      "rrpInc": 37.4,
+      "stock": 0,
+      "eta": "2026-12-16",
+      "image": "https://www.mmt.com.au/Files/Uploads/atdec-ad-30100-wf-f3q__87086.jpg",
+      "description": "Atdec Low profile fixed wall mount\r\nAD-30100-WF has a space-saving design ideal for small displays where screen movement is not required. The two-piece design and built-in bubble level make the installation process quick and easy. The screen is protected against theft with two security screws.\r\nChoose me for: \r\nVery low profile to wall\r\nSmall & discrete footprint\r\nSecurity screws to protect display\r\nFeatures:\r\nDisplays up to 30kg\r\nVESA 75x75 & 100x100\r\nTwo-piece design for easy installation\r\nTheft resistant\r\nMounting hardware included\r\nBlack finish\r\n10 year warranty\r\nLearn more about Atdec for digital signage applications."
+    },
+    {
       "code": "TH-VWV",
       "sku": "",
       "name": "Atdec Modular Video Wall Brackets (set of 2)",
@@ -20989,6 +21073,20 @@
       "description": ""
     },
     {
+      "code": "DGS-F1210-26PS-E",
+      "sku": "",
+      "name": "D-Link 26-Port Smart Managed Switch 230W",
+      "brand": "D-Link",
+      "category": "Networking",
+      "subCategory": "Network - Switches",
+      "rrp": 1045.41,
+      "rrpInc": 1149.95,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DGS-F1210-26PS-E.jpg",
+      "description": "The DGS-F1210 Series switches provide Power over Ethernet (PoE) support, reducing deployment time for IP cameras, VoIP phones, and access points. Dedicated power adapters are no longer required, as the DGS-F1210 Series switches comply with IEEE 802.3af (PoE) and 802.3at (PoE+) standards and provide up to 30 watts per port."
+    },
+    {
       "code": "DGS-F1210-26MPS-E",
       "sku": "",
       "name": "D-Link 26-Port Smart Managed Switch 380W",
@@ -21255,20 +21353,6 @@
       "description": "D-Link Nuclias is an innovative cloud networking solution that allows you to centrally manage your entire network from anywhere, any time through its intuitive portal interface or mobile app. Featuring a full range of cloud-managed access points and switches supported by zerotouch deployment, Nuclias enables small businesses and enterprises to quickly deploy and build a powerful and versatile global wired and wireless network. The DBS-2000 Series Nuclias Cloud-Managed Switches are deployed as pre-managed, zeroconfiguration switches controlled through the D-Link Nuclias cloud. They are best-in-class switches designed specifically for enterprise environments."
     },
     {
-      "code": "DGS-1530-52P",
-      "sku": "",
-      "name": "D-Link 52-Port Stackable Smart 370W",
-      "brand": "D-Link",
-      "category": "Networking",
-      "subCategory": "Network - Switches",
-      "rrp": 3272.68,
-      "rrpInc": 3599.95,
-      "stock": 0,
-      "eta": "2026-12-14",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DGS-1530-52P.jpg",
-      "description": "The DGS-1530 Series are part of the Layer 2 family of D-Link's Stackable Smart Switch product line that provides wired Gigabit speeds for Metro Ethernet and campus networks. They feature a variety of ports, including 10/100/1000BASE-T RJ-45 ports, 1G SFP ports, and 10G SFP+ ports for increased network bandwidth. Surge protection, advanced Layer 2 functions, and a suite of security and management tools make the DGS-1530 Series Stackable Smart Switch ideal for Metro Ethernet and campus applications."
-    },
-    {
       "code": "DBR-330-G",
       "sku": "",
       "name": "D-Link 5G AX3000 Wi-Fi 6 Mobile Hotspot",
@@ -21320,7 +21404,7 @@
       "rrp": 99.95,
       "rrpInc": 109.95,
       "stock": 3,
-      "eta": "2026-12-14",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DES-F1006P-E.jpg",
       "description": "The D-Link DES-F1006P-E 6-Port 10/100 Switch with 4 PoE Ports enables you to connect Power over Ethernet (PoE) devices such as wireless access points (APs), IP cameras, and IP phones to the network. Built with home and small business usersin mind. With a connectivity range of 250 meters, the DES-F1006P-E is ideal for surveillance deployments, and compatible with Cat.5e or Cat.6 copper cable, while 6kV surge protection helps this device withstand power fluctuations and lightning strikes."
     },
@@ -21493,6 +21577,20 @@
       "description": "Experience the ultimate smart home networking solution with D-Link AQUILA PRO AI, built with advanced AI-enabled capabilities for whole home fast and reliable Wi-Fi coverage."
     },
     {
+      "code": "DSL-X3052E",
+      "sku": "",
+      "name": "D-Link AX3000 VDSL2 / ADSL2+ Dual Band",
+      "brand": "D-Link",
+      "category": "Networking",
+      "subCategory": "Network - Router",
+      "rrp": 318.14,
+      "rrpInc": 349.95,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/16R/DSL-X3052E.jpg",
+      "description": "Discover the full potential of your home internet with the D-Link DSL-X3052E. This AX3000 Gigabit Modem Router delivers lightning-fast speeds, ensuring your streaming, calls, and browsing are smooth and uninterrupted. With dual-band 802.11ax Wi-Fi, embrace the bandwidth to power all your devices at once. Four Gigabit Ethernet ports provide a reliable wired connection for demanding tasks. It's not just fast, it's future-proof-prepare for a home network that keeps you ahead of the curve."
+    },
+    {
       "code": "DWA-X3000",
       "sku": "",
       "name": "D-Link AX3000 Wi-Fi 6 PCIe Adapter",
@@ -21600,7 +21698,7 @@
       "rrp": 2227.23,
       "rrpInc": 2449.95,
       "stock": 1,
-      "eta": "2027-03-30",
+      "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16A/d-link.png",
       "description": "589W Redundant Power Supply"
     },
@@ -21659,6 +21757,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16R/DWM-311.jpg",
       "description": "D-Link‘s DWM-311 4G M2M modem , with LTE Cat. 4 technology, along with a Gigabit Ethernet port, ensuring fast and stable wired and wireless network connectionsto meet M2M application requirements."
+    },
+    {
+      "code": "DWR-933M",
+      "sku": "",
+      "name": "D-Link DWR-933M 4G+ Wi-Fi 6 Hotspot",
+      "brand": "D-Link",
+      "category": "Networking",
+      "subCategory": "Network - Router",
+      "rrp": 90.86,
+      "rrpInc": 99.95,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/16R/DWR-933M.jpg",
+      "description": "The DWR-933M CAT6 4G/LTE Mobile Router is a 4G/LTE Cat4 high speed broadband wireless WAN (WWAN) to Wi-Fi mobile hotspot. The DWR-933M uses a 4G Internet connection to give you an easy-to-deploy Wi-Fi network anywhere you need one. Instead of limiting your mobile Internet connection to a single device through a USB dongle, the DWR-933M allows you to create a Wi-Fi hotspot to share your connection. The convenient size means you can share your connection anywhere; use it in a cafe to send e-mail while your friend reads the news, or at the airport so you and your coworkers can work while waiting for your plane."
     },
     {
       "code": "M15-2PK",
@@ -21843,20 +21955,6 @@
       "description": "The DIS-N480-48 is an external power supply for DIS-Series Industrial Switches. This power supply is TS-35/7.5 or 15 DIN Rail mountable. Operating temperature from -25 to 70 Ā°C. It supports power input from 90 to 264 V AC. Power output: 48 to 55 V DC. With 480 Watts power output the DIS-N480-48 power supply is suitable for PoE capable industrial switches: DIS-100G-5PSW and DIS-200G-12PSW."
     },
     {
-      "code": "DEM-CB100S",
-      "sku": "",
-      "name": "D-Link SFP+ to SFP+ Direct Attach Cable",
-      "brand": "D-Link",
-      "category": "Networking",
-      "subCategory": "Network - Switches",
-      "rrp": 163.59,
-      "rrpInc": 179.95,
-      "stock": 0,
-      "eta": "2026-12-14",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/16S/DEM-CB100S.jpg",
-      "description": "10G Passive SFP+ Twinaxial Direct Attach Cable supports speeds of up to 10Gbps, while having lower latency and power consumption than other cables types such as 10GBASE-CX4 and CAT6/CAT6A 10GBASE-T. This makes it an optimal solution for handling high bandwidth transmission within short distances. Suitable for interconnecting devices with 10G SFP+ ports. Available in 1m, 3m, 7m lengths."
-    },
-    {
       "code": "DEM-CB300S",
       "sku": "",
       "name": "D-Link SFP+ to SFP+ Direct Attach Cable",
@@ -22023,6 +22121,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/DAP-E3620OU.png",
       "description": "The DAP-E3620OU Wi-Fi 7 Dual-Band Access Point is designed to meet every day networking needs in both outdoor and general business environments, delivering reliable, stable, and secure wireless connectivity even in harsh conditions. Featuring Wi-Fi 7 dual-band technology, an IP67-rated rugged outdoor enclosure, advanced security features, and centralized management, it effectively supports wireless deployments for outdoor applications."
+    },
+    {
+      "code": "DAP-E9560",
+      "sku": "",
+      "name": "D-Link Wireless BE9500 Wi-Fi 7 Tri-Band PoE Access Point",
+      "brand": "D-Link",
+      "category": "Networking",
+      "subCategory": "Network - Wireless Access Point",
+      "rrp": 681.77,
+      "rrpInc": 749.95,
+      "stock": 0,
+      "eta": "2099-09-09",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/DAP-E9560.png",
+      "description": "The DAP-E9560 BE9500 Ceiling Mount Access Point is designed for Small to Medium-sized. Businesses (SMBs), enterprises, and educational or hospitality environments that require high-speed, reliable wireless connectivity. It delivers exceptional wireless performance, advanced security, and centralised management features to ensure high availability and efficiency in demanding network environments. Whether serving as part of an enterprisegrade wireless infrastructure or extending coverage in public spaces, the DAP-E9560 delivers the performance, security, and scalability modern networks demand."
     },
     {
       "code": "DSL-226",
@@ -23229,6 +23341,20 @@
       "description": "Mini Data Management Hub - Bring scattered data under control with the DS124, a super compact data hub that empowers effortless data centralization, organization, and sharing. License-free solutions in Synology DiskStation Manager (DSM) allow you to establish a secure private cloud, conveniently access files from any device, and collaborate seamlessly with partners or clients."
     },
     {
+      "code": "DS1525+",
+      "sku": "",
+      "name": "Synology DS1525+ 5 Bay DiskStation NAS, 3 Yr Wty",
+      "brand": "Synology",
+      "category": "Networking",
+      "subCategory": "NAS - Network Attached Storage",
+      "rrp": 2450,
+      "rrpInc": 2695,
+      "stock": 0,
+      "eta": "2026-01-15",
+      "image": "https://www.mmt.com.au/Files/Product assets/Images/29/DS1525_.jpg",
+      "description": "Synology DS1525+ is a versatile 5-bay storage solution that scales with your needs, with support for storage expansion,1 10GbE networking,2 and SSD caching3. Built-in 2.5GbE networking \r\nprovides excellent networking performance out of the box. Powered by Synology DiskStation Manager (DSM), this device is a flexible all-in-one solution for data sharing, synchronization, backup, and\r\nsurveillance."
+    },
+    {
       "code": "DS1525NEO+",
       "sku": "",
       "name": "Synology DS1525NEO+ 5 Bay DiskStation NAS - Non-ECC RAM Option",
@@ -23336,7 +23462,7 @@
       "rrp": 6236.36,
       "rrpInc": 6860,
       "stock": 0,
-      "eta": "2026-01-15",
+      "eta": "2026-12-18",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/29/DS3622XS_.jpg",
       "description": "Synology DiskStation DS3622xs+ is a 12-bay tower server NAS for businesses that need large and powerful storage. The DS3622xs+ matches high capacity with strong processing capabilities, making it ideal for business surveillance, virtual machine storage, and video editing. Its storage capacity is easily tripled with two 12-bay DX1222 expansion units. Connectivity, storage, and memory are easily expandable to handle even more demanding workloads. Coupled with a large offering of business applications available for Synology DiskStation  anager (DSM), the DS3622xs+ is much more than a storage device. Backed by Synology's 5-year limited warranty."
     },
@@ -23451,6 +23577,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/29/DX1215II.jpg",
       "description": "Synology DX1215ii delivers an effortless volume expansion and data backup solution for selected Synology DiskStation servers by providing an additional 12 drive slots with SATA III 6Gb/s interface support. Synology DX1215 is backed with Synology's 5-year limited warranty. Synology Live Chat available"
+    },
+    {
+      "code": "DX1222",
+      "sku": "",
+      "name": "Synology DX1222 expanison",
+      "brand": "Synology",
+      "category": "Networking",
+      "subCategory": "NAS - Network Attached Storage",
+      "rrp": 2200.91,
+      "rrpInc": 2421,
+      "stock": 0,
+      "eta": "2027-02-12",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/DX1222.png",
+      "description": "Synology DX1222 expansion units let you add capacity to your Synology DiskStation on the fly. Instantly leverage up to 12 additional 2.5 or 3.5 inch drives in the same deployment thanks to a small footprint, quick installation, and Synology DiskStation Manager’s (DSM) intuitive volume management options. The unit is backed by Synology’s 5-year limited warranty. Applied Models - DS3622xs+ DS2422+"
     },
     {
       "code": "DX517",
@@ -23913,6 +24053,20 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Images/Product Images/D4ER02-16G.png",
       "description": "Applied Models:\r\n26 series:RS6426xs+, RS4826xs+, RS1626xs+"
+    },
+    {
+      "code": "D4ER02-64G",
+      "sku": "",
+      "name": "Synology RAM Module D4ER02-64G",
+      "brand": "Synology",
+      "category": "Networking",
+      "subCategory": "NAS - Accessories",
+      "rrp": 8462.73,
+      "rrpInc": 9309,
+      "stock": 0,
+      "eta": "2027-02-12",
+      "image": "https://www.mmt.com.au/Files/Images/Product Images/D4ER02-64G.png",
+      "description": "DDR4 ECC Registered DIMM\r\nEAN: 4711174726523\r\nCapacity: 64GB"
     },
     {
       "code": "D4NS01-4G",
@@ -25931,20 +26085,6 @@
       "description": "The Vertiv VE Rack is a space-saving, free-standing server rack solution capable of supporting multiple configurations. Designed to efficiently combine cooling, power distribution, cable management, and environmental monitoring infrastructure into one enclosure. Built to provide optimum versality while increasing efficiency suited for demanding IT environments."
     },
     {
-      "code": "MPUIQ-VMCHS",
-      "sku": "",
-      "name": "Vertiv VGA Server Interface Module + USB",
-      "brand": "Vertiv",
-      "category": "Power Protection",
-      "subCategory": "Power ITMS",
-      "rrp": 293.64,
-      "rrpInc": 323,
-      "stock": 0,
-      "eta": "2026-12-16",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/31I/MPUIQ-VMCHS.jpg",
-      "description": "The MPUIQ-VMCHS module is designed to drastically reduce cable bulk. Use your MPUIQVMCHS module to convert keyboard, monitor and mouse signals from a server through a single user-supplied CAT5 cable (4-pair, up to 150 ft/45 m) to your switch. The MPUIQ-VMCHS module draws its power from the server and has Keep Alive functionality that will keep your server working properly with or without connectivity to the Avocent® MergePoint Unity™ switch."
-    },
-    {
       "code": "HC156W9B+P",
       "sku": "",
       "name": "3M HC156W9B High Clarity Privacy Filter",
@@ -26335,20 +26475,6 @@
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/13PA/NP04WK.jpg",
       "description": "Sharp’s NP04WK wall mount kit eases the installation of select Sharp ultra short throw projectors. With complete adjustment of tilt, yaw and roll using the built-in thumb screws, alignment is accurate in keeping the geometry of the image square to the projection surface. This mount allows you to mount your Sharp ultra short throw projector to the wall on which it is projecting."
-    },
-    {
-      "code": "NP42LP",
-      "sku": "",
-      "name": "Sharp NP42LP Projector Lamp",
-      "brand": "Sharp",
-      "category": "Projectors",
-      "subCategory": "Projectors - Lamps and Lenses",
-      "rrp": 376.36,
-      "rrpInc": 414,
-      "stock": 0,
-      "eta": "2026-12-18",
-      "image": "https://www.mmt.com.au/Files/Product assets/Images/13PLL/NP42LP.jpg",
-      "description": "The Sharp NP42LP lamp suits the PA653UG, PA703WG, PA723UG, PA803UG & PA853WG"
     },
     {
       "code": "XP-P721Q-W",
