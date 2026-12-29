@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T11:48:53+10:00",
+  "lastUpdated": "2026-12-29T14:03:50+10:00",
   "count": 2019,
   "products": [
     {
@@ -487,7 +487,7 @@
       "subCategory": "Desktop Supercomputing",
       "rrp": 213.64,
       "rrpInc": 235,
-      "stock": 5,
+      "stock": 3,
       "eta": "2099-09-09",
       "image": "https://www.mmt.com.au/Files/Uploads/Q112-400G-CU0-5.png",
       "description": "400G QSFP112 Passive DAC Cable for DGX Spark Stacking\nKey Features:\nSuitable for NIC-to-NIC or DGX Spark Direct Connection.\n0.5m 400G QSFP112 DAC for NVIDIA DGX Spark Dual-System Interconnect.\nMax Power Consumption <0.25W.\nCompliant with Hot Pluggable QSF112 MSA, IEEE 802.3ck, SFF-8636 Standard.\nCompliant with RoHS Environmental Standard (Lead-free).\nThe 400G QSFP112 is a passive direct attach copper Quad Small Form-factor Pluggable solution achieving 400G transmission (hereafter referred to as QSFP112) is designed for high-density applications. The hot- pluggable transceiver integrates 4 transmitting and 4 receiving channels. QSFP112 to QSFP112 cable assemblies are high performance, high bandwidth and cost effective interconnect solutions which support 400G standards with different data rate applications."
@@ -4141,7 +4141,7 @@
       "subCategory": "Desktop Computers",
       "rrp": 2850,
       "rrpInc": 3135,
-      "stock": 40,
+      "stock": 39,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/19/A41KCPT.jpg",
       "description": "The HP Elite Mini 800 Desktop PC delivers the high-performance needed to develop complex presentations, crunch big numbers, and quickly create compelling content. Equipped with a powerful Intel processor, responsive graphics, and smart deployment options, this is the right PC for big jobs done in small spaces."
@@ -22019,7 +22019,7 @@
       "subCategory": "Network - Router",
       "rrp": 362.73,
       "rrpInc": 399,
-      "stock": 55,
+      "stock": 54,
       "eta": "",
       "image": "https://www.mmt.com.au/Files/Product assets/Images/16R/NF20MESH2_B.jpg",
       "description": "The CloudMesh Gateway (NF20MESH) works wirelessly with the CloudMesh Satellite (NS-02), forming a single powerful Whole Home Wi-Fi Mesh network with all the control and settings centralized on the gateway. The gateway becomes the Wi-Fi Mesh master node and the Wi-Fi client device roams seamlessly between satellites and the gateway.\nNF20MESH: NetComm NF20MESH CloudMesh Wi-Fi 6 VDSL2/ADSL2 Networking Gateway with VoIP\nNS-02: NetComm CloudMesh WiFi6 Satellite"
